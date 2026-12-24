@@ -1,0 +1,7 @@
+{
+  "name": "mongo-crud",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": { "mongoose": "^8.0.0" }
+}
